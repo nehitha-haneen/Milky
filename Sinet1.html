@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SINET Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    .contact-section {
+        padding: 40px;
+        background-color: #fafafa;
+    }
+    .contact-title {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+    .contact-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 30px;
+    }
+    .contact-box {
+        flex: 1;
+        min-width: 250px;
+    }
+    .contact-box h3 {
+        margin: 0;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    .contact-box p {
+        margin: 5px 0;
+        line-height: 1.5;
+        font-size: 14px;
+        color: #444;
+    }
+    .contact-box .phone {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 14px;
+        margin: 3px 0;
+    }
+    .social-icons {
+        margin-top: 10px;
+    }
+    .social-icons a {
+        display: inline-block;
+        margin-right: 8px;
+    }
+    .social-icons img {
+        width: 28px;
+        height: 28px;
+    }
+    @media (max-width: 768px) {
+        .contact-container {
+            flex-direction: column;
+        }
+    }
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    .review-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 30px;
+        background-color: #f8f9fa;
+    }
+    .review-left {
+        max-width: 50%;
+    }
+    .google-logo {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+    .google-logo img {
+        height: 60px;
+        margin-right: 10px;
+    }
+    .stars {
+        color: #f4b400;
+        font-size: 20px;
+        margin-left: 5px;
+    }
+    .review-text {
+        font-size: 20px;
+        color: #333;
+    }
+    .review-text strong {
+        color: #000;
+    }
+    .map iframe {
+        width: 400px;
+        height: 250px;
+        border: 0;
+        align-items: center;
+    }
+    @media (max-width: 768px) {
+        .review-section {
+            flex-direction: column;
+            text-align: center;
+        }
+        .map iframe {
+            width: 100%;
+            margin-top: 20px;
+        }
+    }
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+    }
+
+    .feature-list {
+        max-width: 900px;
+        margin: 50px auto;
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    .feature-item {
+        padding: 12px 20px;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .feature-item:nth-child(odd) {
+        background-color: #e2f6f8;
+    }
+
+    .feature-item:nth-child(even) {
+        background-color: #ffffff;
+    }
+
+    .feature-item strong {
+        font-weight: bold;
+    }
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: auto;
+        padding: 50px 20px;
+    }
+
+    .top-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .thumb {
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        color: #0c6396;
+        font-weight: bold;
+    }
+
+    .thumb-icon {
+        font-size: 80px;
+        margin-right: 10px;
+        color: #125277;
+    }
+
+    .character {
+        margin-top: 20px;
+    }
+
+    .character img {
+        max-width: 150px;
+    }
+
+    .right-text {
+        margin-top: 20px;
+        font-size: 24px;
+        color: #333;
+        font-family: "Times New Roman", serif;
+    }
+
+    h2 {
+        margin-top: 50px;
+        font-size: 28px;
+        color: #064a8f;
+    }
+
+    p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+    }
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 40px;
+        background-color: white;
+        max-width: 1200px;
+        margin: auto;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    }
+    .text-section {
+        max-width: 50%;
+    }
+    .text-section h1 {
+        color: #003366;
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+    .text-section h2 {
+        color: #003366;
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+    .text-section p {
+        color: #555;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+    .contact-info {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .contact-info li {
+        margin-bottom: 10px;
+        font-size: 16px;
+        color: #333;
+    }
+    .contact-info i {
+        color: orange;
+        margin-right: 10px;
+    }
+    .image-section img {
+        max-width: 500px;
+        height: auto;
+        border-radius: 5px;
+    }
+   body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: gray;
+    }
+    .services {
+        max-width: 1200px;
+        margin: auto;
+        padding: 50px 20px;
+    }
+    .row {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin-bottom: 50px;
+    }
+    .service-item {
+        text-align: center;
+        color: gray;
+    }
+    .service-item img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.301);
+        padding: 15px;
+        object-fit: contain;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        transition: transform 0.3s ease;
+    }
+    .service-item img:hover {
+        transform: scale(1.05);
+    }
+    .service-item p {
+        margin-top: 15px;
+        font-size: 18px;
+    }
+  body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: rgb(0, 0, 0);
+        margin: 0;
+        padding: 0;
+    }
+    .job-section {
+        padding: 50px 20px;
+    }
+    .job-section h2 {
+        color: #003366;
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+    .job-section a {
+        color: #336699;
+        font-size: 18px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+    .job-section a:hover {
+        color: #004080;
+        text-decoration: underline;
+    }
+    .job-section img {
+        margin-top: 30px;
+        max-width: 100%;
+        height: auto;
+    }
+   body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f8f9fa;
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        max-width: 700px;
+        margin: 50px auto;
+        padding: 20px;
+    }
+    h2 {
+        color: #003366;
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+    p {
+        color: #666;
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+    .course-link {
+        display: block;
+        background-color: #0066cc;
+        color: white;
+        text-decoration: none;
+        padding: 15px;
+        margin: 10px 0;
+        font-size: 18px;
+        border-radius: 5px;
+        transition: 0.3s ease;
+        text-align: left;
+    }
+    .course-link:hover {
+        background-color: #004c99;
+    }
+  body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1 {
+        color: #1d4d91;
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    p.subtitle {
+        color: #004080;
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+
+    .courses {
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        flex-wrap: wrap;
+    }
+
+    .course-card {
+        background: white;
+        border-radius: 10px;
+        padding: 30px;
+        width: 300px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .course-card h2 {
+        font-size: 28px;
+        color: #8b0000;
+        margin-bottom: 10px;
+    }
+
+    .course-card p {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .details-btn {
+        background-color: #8b0000;
+        color: yellow;
+        font-size: 18px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .details-btn:hover {
+        background-color: orange;
+        color: white;
+    }
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+    h1 {
+        color: #004080;
+        font-size: 42px;
+        margin-top: 30px;
+    }
+    p {
+        color: #004080;
+        font-size: 20px;
+        max-width: 900px;
+        margin: 15px auto 50px;
+    }
+    .diploma-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 60px;
+        max-width: 900px;
+        margin: auto;
+    }
+    .diploma-item {
+        text-align: center;
+    }
+    .diploma-title {
+        font-size: 28px;
+        font-weight: bold;
+        color: #8b0000;
+    }
+    .diploma-desc {
+        font-size: 18px;
+        color: #333;
+        margin: 10px 0 20px;
+    }
+    .brochure-btn {
+        display: inline-block;
+        background-color: #8b0000;
+        color: yellow;
+        padding: 8px 18px;
+        font-size: 16px;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 4px;
+    }
+    @media (max-width: 768px) {
+        .diploma-container {
+            grid-template-columns: 1fr;
+        }
+    }
+  body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f9f9f9;
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 40px;
+    }
+    .left-section {
+        flex: 1;
+        min-width: 300px;
+        padding: 20px;
+    }
+    .left-section h1 {
+        font-size: 40px;
+        color: #333;
+        line-height: 1.3;
+    }
+    .right-section {
+        flex: 1;
+        min-width: 300px;
+        padding: 20px;
+    }
+    .courses-list {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+    .course-item {
+        text-align: center;
+        font-size: 14px;
+        font-weight: bold;
+    }
+    .brochure-btn {
+        display: inline-block;
+        margin-top: 5px;
+        background-color: #8b0000;
+        color: yellow;
+        font-weight: bold;
+        font-size: 12px;
+        padding: 2px 8px;
+        border-radius: 3px;
+        text-decoration: none;
+    }
+    .availability-title {
+        text-align: center;
+        color: #004080;
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    .table-section {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    table {
+        border-collapse: collapse;
+        background: white;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        min-width: 200px;
+    }
+    table th {
+        background-color: #004080;
+        color: white;
+        padding: 10px;
+        text-align: left;
+    }
+    table td {
+        padding: 8px 12px;
+        border-bottom: 1px solid #ddd;
+    }
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column;
+        }
+        .courses-list {
+            grid-template-columns: repeat(2, auto);
+        }
+        .table-section {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #0066cc;
+            color: white;
+            padding: 10px 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .help-line {
+            background-color: red;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 14px;
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .whatsapp {
+            background-color: green;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 14px;
+            position: absolute;
+            top: 15px;
+            right: 15px;
+        }
+        h1 {
+            color: #004080;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 16px;
+            color: #004080;
+        }
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 600px;
+            margin: 40px auto;
+        }
+        .course-card {
+            background-color: white;
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: auto;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .course-card img {
+            width: 300px;
+            height: 300px;
+            margin-bottom: 10px;
+        }
+        .course-card:hover {
+            transform: scale(1.05);
+        }
+        .course-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #004080;
+        }
+    </style>
+</head>
+<body>
+
+    <header>SINET
+        <div style="text-align: start;">SINET</div>
+    </header>
+    
+    <div class="help-line">Help Line</div>
+    <div class="whatsapp">WhatsApp</div>
+
+    <h1><strong>WELCOME</strong></h1>
+    <p><big>"to Sinet Education, the leading ISO certified Educational and Job training brand"</big></p>
+    <p><big>Click here to choose your course:</big></p>
+
+    <div class="courses">
+        <div class="course-card">
+            <img src="images/sinet-software-courses.webp" alt="Software Icon">
+            <div class="course-title"></div>
+        </div>
+        <div class="course-card">
+            <img src="images/sinet-accounting-courses.webp" alt="Accounting Icon">
+            <div class="course-title"></div>
+        </div>
+        <div class="course-card">
+            <img src="images/sinet-networking-courses.webp" alt="Networking Icon">
+            <div class="course-title"></div>
+        </div>
+        <div class="course-card">
+            <img src="images/sinet-multimedia-courses.webp" alt="Multimedia Icon">
+            <div class="course-title"></div>
+        </div>
+    </div>
+
+<div class="container">
+    <div class="left-section">
+        <h1>Master the Best Placement Oriented Courses from SINET</h1>
+    </div>
+    <div class="right-section">
+        <div class="courses-list">
+            <div class="course-item">
+                SAP FI-CO <br>
+                <a href="#" class="brochure-btn">Brochure</a>
+            </div>
+            <div class="course-item">
+                PYTHON F-STACK <br>
+                <a href="#" class="brochure-btn">Brochure</a>
+            </div>
+            <div class="course-item">
+                CCNP CCNA <br>
+                <a href="#" class="brochure-btn">Brochure</a>
+            </div>
+            <div class="course-item">
+                SAP MM <br>
+                <a href="#" class="brochure-btn">Brochure</a>
+            </div>
+            <div class="course-item">
+                Flutter Dart <br>
+                <a href="#" class="brochure-btn">Brochure</a>
+            </div>
+            <div class="course-item">
+                Azure ADMIN <br>
+                <a href="#" class="brochure-btn">Brochure</a>
+            </div>
+        </div>
+
+        <div class="availability-title">Class available in any Time!</div>
+
+        <div class="table-section">
+            <table>
+                <tr><th>CLASS AVAILABLE</th></tr>
+                <tr><td>Online Class</td></tr>
+                <tr><td>Offline Class</td></tr>
+                <tr><td>Regular Class</td></tr>
+                <tr><td>Week End Class</td></tr>
+                <tr><td>Evening & Night</td></tr>
+            </table>
+
+            <table>
+                <tr><th>CLASS TIME</th></tr>
+                <tr><td>Half Day Daily</td></tr>
+                <tr><td>Daily 3 Hours</td></tr>
+                <tr><td>Daily 1 Hour</td></tr>
+                <tr><td>Weekly 5 Hours</td></tr>
+                <tr><td>Customized</td></tr>
+            </table>
+        </div>
+    </div>
+</div>
+
+<h1>Join for Hot Diplomas</h1>
+    <p><big>"Sinet education Crafted Diploma programs using the best of industry and career-demanding Tools and Practices"</big></p>
+
+    <div class="diploma-container">
+        <div class="diploma-item">
+            <div class="diploma-title">DBFM</div>
+            <div class="diploma-desc">Diploma in Business Finance Management</div>
+            <a href="#" class="brochure-btn">Brochure</a>
+        </div>
+        <div class="diploma-item">
+            <div class="diploma-title">DISE</div>
+            <div class="diploma-desc">Diploma in Software Engineering</div>
+            <a href="#" class="brochure-btn">Brochure</a>
+        </div>
+        <div class="diploma-item">
+            <div class="diploma-title">DITA</div>
+            <div class="diploma-desc">Diploma in IT Infrastructure Administration</div>
+            <a href="#" class="brochure-btn">Brochure</a>
+        </div>
+        <div class="diploma-item">
+            <div class="diploma-title">DGID</div>
+            <div class="diploma-desc">Diploma in Graphic Illustration Designing</div>
+            <a href="#" class="brochure-btn">Brochure</a>
+        </div>
+    </div>
+
+    <h1>Hot Trending Courses</h1>
+    <p class="subtitle"><big>Master the most trending online or offline courses with affordable fees and Job placements from Sinet!</big></p>
+
+    <div class="courses">
+        <div class="course-card">
+            <h2>MERN STACK</h2>
+            <p>MERN Stack Development Course</p>
+            <button class="details-btn">Details</button>
+        </div>
+
+        <div class="course-card">
+            <h2>Python Full Stack</h2>
+            <p>Python Fullstack Course</p>
+            <button class="details-btn">Details</button>
+        </div>
+    </div>
+
+    <div class="container">
+    <h2><big>Short Term Courses</big></h2>
+    <p>"Select our tailor-made, industry-endorsed crash course programs with Certification."</p>
+    
+    <a href="#" class="course-link">Financial Accounting Courses &gt;&gt;</a>
+    <a href="#" class="course-link">Software Development Courses &gt;&gt;</a>
+    <a href="#" class="course-link">Networking Cloud Courses &gt;&gt;</a>
+    <a href="#" class="course-link">CAD and Multimedia Courses &gt;&gt;</a>
+</div>
+
+<div class="job-section">
+    <h2>JOB PLACEMENTS</h2>
+    <a href="#">Click here to see our latest job placements here</a>
+    <br>
+    <img src="images/job-placement-sinet-perinthalmanna.webp" alt="Job Placement Illustration">
+</div>
+
+<div class="services">
+    <!-- Top Row -->
+    <div class="row">
+        <div class="service-item">
+            <img src="images/Get-Certified.png" alt="Get Certified">
+            <p>Get Certified</p>
+        </div>
+        <div class="service-item">
+            <img src="images/Certificate-verification.png" alt="Certificate Verification">
+            <p>Certificate Verification</p>
+        </div>
+        <div class="service-item">
+            <img src="images/sinet-support.png" alt="Career Guidance">
+            <p>Free Career Guidance</p>
+        </div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="row">
+        <div class="service-item">
+            <img src="images/Global-Winners.png" alt="Global Winners">
+            <p>Global Winners</p>
+        </div>
+        <div class="service-item">
+            <img src="images/Testimonials.png" alt="Testimonials">
+            <p>What Our Students Say!</p>
+        </div>
+        <div class="service-item">
+            <img src="images/sinet-got-awards.png" alt="Press & Awards">
+            <p>Press TV @ Awards</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="text-section">
+        <h1>SINET</h1>
+        <h2>REGIONAL JOB TRAINING INSTITUTE IN PERINTALMANNA MALAPPURAM</h2>
+        <li><i class="fa fa-map-marker-alt"></i> Location</li>
+        <p><strong>SINET Education</strong><br>
+        First Floor, City Complex, Near Traffic Junction,<br>
+        Calicut Road, Perinthalmanna,<br>
+        Malappuram DT, Kerala, India. Pin 679322</p>
+
+        <ul class="contact-info">
+            
+            <li><i class="fa fa-phone"></i> 8086 800 700</li>
+            <li><i class="fa fa-phone"></i> 7059 800 700</li>
+            <li><i class="fa fa-phone"></i> 9946 668 186</li>
+            <li><i class="fa fa-phone"></i> 04933 227 816</li>
+        </ul>
+    </div>
+
+    <div class="image-section">
+        <img src="images/python-course-in-sinet-institute.webp" alt="Institute Building">
+    </div>
+</div>
+
+<div class="section">
+
+   <div class="image-container">
+    <img src="images/sinet-institute-advantages.webp" alt="Advantages">
+    
+    
+</div>
+    <h2>SINET ADVANTAGES</h2>
+    <p>(20 Reasons to Join Sinet Institute.)</p>
+</div>
+
+<div class="feature-list">
+    <div class="feature-item">
+        Sinet is an <strong>ISO 9001: 2015 Certified</strong> educational organization.
+    </div>
+    <div class="feature-item">
+        Sinet academic team has <strong>20+ years of experience</strong> in education and training.
+    </div>
+    <div class="feature-item">
+        Sinet is the only <strong>WATO Guarantee</strong> Offered Institute (Warranty against Technology Obsolescence)
+    </div>
+    <div class="feature-item">
+        Sinet courses are <strong>highly affordable</strong> and gives value for money.
+    </div>
+    <div class="feature-item">
+        24 Hour broadband connection and <strong>Wi-Fi enabled campus</strong>.
+    </div>
+    <div class="feature-item">
+        Sinet has collaborative associations with global education leaders.
+    </div>
+    <div class="feature-item">
+        Regional tie-ups with Government agencies for education and training.
+    </div>
+    <div class="feature-item">
+        Sinet is a <strong>licensed SAP user</strong> since 2012.
+    </div>
+    <div class="feature-item">
+        Sinet is one of the certification facilitators of <strong>global certification</strong> leaders like Microsoft, Oracle, Redhat, Cisco, SAP, etc.
+    </div>
+    <div class="feature-item">
+        Sinet offers effective <strong>job placement training</strong>, self-internship, experience certificates after job training, and job searching support.
+    </div>
+    <div class="feature-item">
+        Sinet provides <strong>IEEE project solutions</strong> and assistance for engineering students.
+    </div>
+    <div class="feature-item">
+        Sinet gives <strong>educational loans at 0% interest</strong>
+    </div>
+    <div class="feature-item">
+        Sinet runs <strong>“Earn while learn”</strong> support program for financially poor students.
+    </div>
+    <div class="feature-item">
+        Sinet maintains academically and professionally<strong>qualified and experienced faculties</strong>
+    </div>
+    <div class="feature-item">
+        Sinet is one of the<strong>top-ranked education brands</strong>in India by leading public review companies
+    </div>
+    <div class="feature-item">
+        Sinet Education Trained more than<strong>10,000 + Students</strong>
+    </div>
+    <div class="feature-item">
+     <strong>Intership</strong>Facility available for selected Courses
+    </div>
+    <div class="feature-item">
+        Sinet Conducts <strong>Free Job Placement</strong> and Skill enhasment Training.
+    </div>
+    <div class="feature-item">
+        Sinet Education offers <strong>Best Alumni Services</strong>
+    </div>
+    <div class="feature-item">
+        Active <strong>Job Placement Cell</strong> with 100% Assistance up to getting hired.
+    </div>
+</div>
+
+<div class="review-section">
+    <div class="review-left">
+        <div class="google-logo">
+            <img src="images/sinet-google-revies.webp" alt="Google Logo">
+            
+        </div>
+        <div class="review-text">
+            <big>SINET Institute has more than <strong>1900</strong> Google Five-Star reviews!</big>
+        </div>
+    </div>
+    <div class="map">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.114564611877!2d76.21701847485642!3d10.810340089346073!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7dbe013f8fd7b%3A0x1f5f5ec16f05d2e4!2sSINET%20-%20SAP%2C%20Accounting%2C%20Python%2C%20CCNA%20%26%20CCNP!5e0!3m2!1sen!2sin!4v1691679999999!5m2!1sen!2sin" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+</div>
+
+
+<div class="contact-section">
+    <h2 class="contact-title"><strong>Contact US!</strong></h2>
+    <div class="contact-container">
+
+        <div class="contact-box">
+            <p><strong>Perinthalmanna MALAPPURAM</strong></p>
+            <p>SINET Education,<br>
+               First Floor, City Complex, Near Traffic Junction,<br>
+               Calicut Road, Perinthalmanna,<br>
+               Malappuram DT, Kerala, India. Pin 679322</p>
+            <div class="phone"> 8086 800 700</div>
+            <div class="phone"> 7059 800 700</div>
+            <div class="phone"> 9946 668 186</div>
+            <div class="phone"> 04933 227 816</div>
+            <p>info@sinet.in</p>
+            <div class="social-icons">
+                <a href="#"><img src="images/SINET_fb.png" alt="Facebook"></a>
+                <a href="#"><img src="images/SINET_LIn.png" alt="LinkedIn"></a>
+                <a href="#"><img src="images/SINET_Insta.png" alt="Instagram"></a>
+                <a href="#"><img src="images/SINET_Twitter.png" alt="Twitter"></a>
+                <a href="#"><img src="images/SINET_Ytb.png" alt="YouTube"></a>
+                <a href="#"><img src="images/SINET_WhatsApp.png" alt="WhatsApp"></a>
+            </div>
+        </div>
+
+        <div class="contact-box">
+            <h3>Manjeri</h3>
+            <p><strong>MALAPPURAM</strong></p>
+            <p>SINET Education,<br>
+               2nd Floor, MKM Complex, Above SBI ATM,<br>
+               Opp New Bus Stand, Pandikkad Road, Manjeri,<br>
+               Malappuram DT, Kerala, India</p>
+            <div class="phone"> 8943 800 700</div>
+            <div class="phone"> 9946 668 186</div>
+        </div>
+
+    
+        <div class="contact-box">
+            <h3> SINET Affiliate Educational Services available:</h3>
+            <p>Kuttippuram, Edappal, Valancheri, Malappuram, Nilambur, Mannarkad, Pattambi, Cherpulassery, Wandoor, Pandikkad, Gudallore</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
